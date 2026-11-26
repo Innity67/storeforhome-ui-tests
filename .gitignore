@@ -11,3 +11,5 @@ allure-results/
 allure-report/
 test-results/
 /*.pdf
+/DEMO.md
+/ARCHITECTURE.md
