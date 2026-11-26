@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+.vscode/
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+allure-results/
+allure-report/
+test-results/
+/*.pdf
